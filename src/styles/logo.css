@@ -1,0 +1,98 @@
+/* 3x previous size: 56px -> 168px */
+.jarvis-logo {
+  position: relative;
+  width: 168px;
+  height: 168px;
+  margin-top: 20px;
+  flex-shrink: 0;
+}
+
+.jarvis-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.jarvis-ring-outer {
+  animation: spin-cw 12s linear infinite;
+  box-shadow:
+    0 0 20px var(--cyan-glow),
+    0 0 16px var(--orange-glow),
+    inset 0 0 12px var(--cyan-dim);
+}
+
+.jarvis-ring-inner {
+  inset: 14px;
+  animation: spin-ccw 8s linear infinite;
+  box-shadow:
+    0 0 14px var(--orange-glow),
+    0 0 12px var(--cyan-glow),
+    inset 0 0 10px var(--orange-dim);
+}
+
+.jarvis-ring-outer::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border: 2px solid var(--cyan);
+  border-top-color: var(--orange);
+  border-bottom-color: var(--orange);
+  opacity: 0.85;
+}
+
+.jarvis-ring-inner::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border: 1px solid var(--orange);
+  border-left-color: var(--cyan);
+  border-right-color: var(--cyan);
+  opacity: 0.85;
+}
+
+.jarvis-tick {
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  width: 2px;
+  height: 8px;
+  margin-left: -1px;
+  transform-origin: 50% 84px;
+}
+
+.jarvis-ring-inner .jarvis-tick {
+  transform-origin: 50% 70px;
+  height: 6px;
+  top: 4px;
+}
+
+.jarvis-tick.tick-cyan {
+  background: var(--cyan);
+  box-shadow: 0 0 6px var(--cyan);
+}
+
+.jarvis-tick.tick-orange {
+  background: var(--orange);
+  box-shadow: 0 0 6px var(--orange);
+}
+
+.jarvis-logo-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  font-weight: bold;
+  letter-spacing: 0.35rem;
+  color: var(--cyan);
+  text-shadow:
+    0 0 12px var(--cyan),
+    0 0 20px var(--orange),
+    0 0 30px var(--cyan-dim);
+  z-index: 2;
+  animation: text-glow 2.5s ease-in-out infinite;
+}

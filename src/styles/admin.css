@@ -1,0 +1,98 @@
+.admin-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.admin-portal {
+  width: min(480px, 90vw);
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 24px;
+  background: var(--black);
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-header h2 {
+  letter-spacing: 0.4rem;
+  font-size: 1rem;
+}
+
+.admin-close {
+  border: 1px solid var(--cyan);
+  width: 32px;
+  height: 32px;
+  font-size: 0.8rem;
+}
+
+.admin-section {
+  margin-bottom: 20px;
+}
+
+.admin-section h3 {
+  font-size: 0.7rem;
+  letter-spacing: 0.3rem;
+  color: var(--cyan-dim);
+  margin-bottom: 12px;
+}
+
+.admin-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.7rem;
+  letter-spacing: 0.1rem;
+  margin-bottom: 12px;
+}
+
+.admin-section input[type="text"],
+.admin-section input[type="password"],
+.admin-section input[type="number"] {
+  padding: 10px;
+  border: 1px solid var(--cyan-dim);
+  font-size: 0.8rem;
+}
+
+.admin-check {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 10px !important;
+}
+
+.admin-footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.admin-save {
+  padding: 12px 24px;
+  border: 1px solid var(--cyan);
+  letter-spacing: 0.2rem;
+}
+
+.admin-save:hover {
+  box-shadow: 0 0 25px var(--cyan-glow);
+}
+
+.admin-saved {
+  animation: blink 0.5s ease infinite;
+  letter-spacing: 0.2rem;
+}
+
+.admin-hint {
+  margin-top: 16px;
+  font-size: 0.65rem;
+  color: var(--cyan-dim);
+  letter-spacing: 0.1rem;
+}

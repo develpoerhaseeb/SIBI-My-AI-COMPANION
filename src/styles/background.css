@@ -1,0 +1,77 @@
+.bg-effects {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 191, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 107, 0, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-scan-full {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), var(--orange), transparent);
+  box-shadow: 0 0 20px var(--cyan);
+  animation: scan-line-v 8s linear infinite;
+  opacity: 0.4;
+}
+
+.bg-data-stream {
+  position: absolute;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  animation: data-stream 2s linear infinite;
+  opacity: 0.5;
+}
+
+.bg-data-left {
+  left: var(--hud-inset);
+  background: repeating-linear-gradient(
+    180deg,
+    transparent,
+    transparent 8px,
+    var(--cyan-dim) 8px,
+    var(--cyan) 10px,
+    transparent 12px
+  );
+}
+
+.bg-data-right {
+  right: var(--hud-inset);
+  background: repeating-linear-gradient(
+    180deg,
+    transparent,
+    transparent 8px,
+    var(--orange-dim) 8px,
+    var(--orange) 10px,
+    transparent 12px
+  );
+}
+
+.bg-particle {
+  position: absolute;
+  bottom: 0;
+  border-radius: 50%;
+  animation: float-particle linear infinite;
+}
+
+.particle-cyan {
+  background: var(--cyan);
+  box-shadow: 0 0 6px var(--cyan);
+}
+
+.particle-orange {
+  background: var(--orange);
+  box-shadow: 0 0 6px var(--orange);
+}

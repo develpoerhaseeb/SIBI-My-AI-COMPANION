@@ -1,0 +1,16 @@
+{
+  "password": "sibi",
+  "theme": "#00BFFF",
+  "apiKeys": {
+    "groq": "",
+    "openai": "",
+    "weather": "",
+    "custom": ""
+  },
+  "settings": {
+    "soundEnabled": true,
+    "particlesEnabled": true,
+    "scanLinesEnabled": true,
+    "typingSpeed": 30
+  }
+}

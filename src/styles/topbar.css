@@ -1,0 +1,100 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  margin: 0;
+  min-height: 44px;
+  height: auto;
+  position: relative;
+  z-index: 10;
+}
+
+.topbar::before,
+.topbar::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  animation: spark 2s ease infinite;
+}
+
+.topbar::before {
+  top: 4px;
+  left: 4px;
+  background: var(--cyan);
+  box-shadow: 0 0 8px var(--cyan);
+  animation-delay: 0.5s;
+}
+
+.topbar::after {
+  bottom: 4px;
+  right: 4px;
+  background: var(--orange);
+  box-shadow: 0 0 8px var(--orange);
+  animation-delay: 1.2s;
+}
+
+.topbar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.topbar-time {
+  font-size: 1.2rem;
+  text-shadow: 0 0 10px var(--cyan), 0 0 8px var(--orange-dim);
+}
+
+.topbar-date {
+  font-size: 0.7rem;
+  color: var(--cyan-dim);
+  letter-spacing: 0.1rem;
+}
+
+.topbar-center {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.weather-icon {
+  font-size: 1.2rem;
+  color: var(--orange);
+  animation: text-glow-orange 2s ease-in-out infinite;
+}
+
+.weather-temp {
+  font-size: 1.1rem;
+  animation: number-flicker 4s ease infinite;
+}
+
+.weather-desc {
+  color: var(--cyan-dim);
+  letter-spacing: 0.15rem;
+  font-size: 0.75rem;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.topbar-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  letter-spacing: 0.15rem;
+  color: var(--orange);
+  animation: blink 2s ease infinite;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 10px var(--orange), 0 0 6px var(--cyan);
+}
